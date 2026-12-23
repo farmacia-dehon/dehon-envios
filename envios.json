@@ -15804,5 +15804,39 @@
   "dias_uteis": "22/12/2026",
   "ultima_atualizacao": "23/12/2026 07:42",
   "status": "Entregue"
+ },
+ {
+  "awb": "57771326662",
+  "requisicao": "265020",
+  "destinatario": "MARIA AURILENE PINTO SAMPAIO HOLANDA",
+  "destino": "Itapipoca/CE",
+  "emissao": "22/12/2026",
+  "frete": 70.02,
+  "valor_produto": 120.8,
+  "cpf": "00001213393",
+  "telefone": "85991996539",
+  "prev_entrega": "",
+  "data_entrega": "",
+  "ent_dehon": "18/12/2026",
+  "dias_uteis": "28/12/2026",
+  "ultima_atualizacao": "23/12/2026 15:51",
+  "status": "Em andamento"
+ },
+ {
+  "awb": "57771153235",
+  "requisicao": "264745",
+  "destinatario": "BARBARA PEREIRA D ALENCAR",
+  "destino": "Fortaleza/CE",
+  "emissao": "22/12/2026",
+  "frete": 39.43,
+  "valor_produto": 800.0,
+  "cpf": "07473702572",
+  "telefone": "85985280685",
+  "prev_entrega": "",
+  "data_entrega": "",
+  "ent_dehon": "18/12/2026",
+  "dias_uteis": "28/12/2026",
+  "ultima_atualizacao": "23/12/2026 15:51",
+  "status": "Em andamento"
  }
 ]
